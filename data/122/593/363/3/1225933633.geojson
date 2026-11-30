@@ -26,6 +26,12 @@
     "lbl:bbox":"56.38843,23.85376,56.42843,23.89376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8490872579104: \"4c6133d3-40ed-4b67-a660-e8cbeebf97b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":289092
+        "gn:id":289092,
+        "ovtr:id":"4c6133d3-40ed-4b67-a660-e8cbeebf97b6"
     },
     "wof:country":"OM",
     "wof:geomhash":"1142c51121a49257134d20255e2beb84",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1225933633,
-    "wof:lastmodified":1566672912,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Wuqbah",
     "wof:parent_id":1108721101,
     "wof:placetype":"locality",

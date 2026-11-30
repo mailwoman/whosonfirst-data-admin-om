@@ -26,6 +26,12 @@
     "lbl:bbox":"56.91017,24.10272,56.95017,24.14272",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501643991397: \"dcd9be21-1fc7-4061-88df-634e6d45d351\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":289152
+        "gn:id":289152,
+        "ovtr:id":"dcd9be21-1fc7-4061-88df-634e6d45d351"
     },
     "wof:country":"OM",
     "wof:geomhash":"867b78b78748cb45b80f4a8bf96ae6a4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293862127,
-    "wof:lastmodified":1566672765,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mukhaylif",
     "wof:parent_id":1108721083,
     "wof:placetype":"locality",

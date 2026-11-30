@@ -26,6 +26,12 @@
     "lbl:bbox":"58.97139,23.0125,59.01139,23.0525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380367597512: \"0da15877-5040-4ead-aa94-283e74a90b00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":411289
+        "gn:id":411289,
+        "ovtr:id":"0da15877-5040-4ead-aa94-283e74a90b00"
     },
     "wof:country":"OM",
     "wof:geomhash":"94fb8619aa1048958f482426772f9ecb",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242775469,
-    "wof:lastmodified":1566672890,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suwayh",
     "wof:parent_id":421186553,
     "wof:placetype":"locality",

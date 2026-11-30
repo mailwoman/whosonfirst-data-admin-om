@@ -26,6 +26,12 @@
     "lbl:bbox":"53.34946,16.72326,53.38946,16.76326",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8835302010559: \"fd8e99df-6273-4c52-aad8-467ea74b7bf5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11556113
+        "gn:id":11556113,
+        "ovtr:id":"fd8e99df-6273-4c52-aad8-467ea74b7bf5"
     },
     "wof:country":"OM",
     "wof:geomhash":"ce11ba73792f062d9b510c4d3e7bdf0c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326815949,
-    "wof:lastmodified":1566672696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arqaf",
     "wof:parent_id":421172085,
     "wof:placetype":"locality",

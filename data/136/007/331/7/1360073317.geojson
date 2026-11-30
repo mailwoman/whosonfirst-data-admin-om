@@ -26,6 +26,12 @@
     "lbl:bbox":"57.07848,23.94513,57.11848,23.98513",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339499115043: \"9ced5330-7767-4a3d-bacf-008ade34ecd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":412183
+        "gn:id":412183,
+        "ovtr:id":"9ced5330-7767-4a3d-bacf-008ade34ecd0"
     },
     "wof:country":"OM",
     "wof:geomhash":"8397ccf0af77cded73956cdb0390f003",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360073317,
-    "wof:lastmodified":1566672842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sur Qutayt",
     "wof:parent_id":421195843,
     "wof:placetype":"locality",

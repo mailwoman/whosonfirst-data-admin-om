@@ -26,6 +26,12 @@
     "lbl:bbox":"56.35781,23.85536,56.39781,23.89536",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775580874572: \"2ee4e027-1900-4e0f-9599-ea4c6bbc260f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":411788
+        "gn:id":411788,
+        "ovtr:id":"2ee4e027-1900-4e0f-9599-ea4c6bbc260f"
     },
     "wof:country":"OM",
     "wof:geomhash":"43475dfbbb977900a9782ba02c7a4192",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193007937,
-    "wof:lastmodified":1566672810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sadamat al Khanabish",
     "wof:parent_id":1108721101,
     "wof:placetype":"locality",

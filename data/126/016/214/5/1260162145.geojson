@@ -26,6 +26,12 @@
     "lbl:bbox":"56.85417,24.17611,56.89417,24.21611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600495017217: \"022db0e8-b8b4-4f27-b1dc-0d82baf6f341\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":289463
+        "gn:id":289463,
+        "ovtr:id":"022db0e8-b8b4-4f27-b1dc-0d82baf6f341"
     },
     "wof:country":"OM",
     "wof:geomhash":"2f8e52353bd1c77040a580e59cf829f6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260162145,
-    "wof:lastmodified":1566672821,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu Durus",
     "wof:parent_id":1108721083,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.12813,17.25109,54.16813,17.29109",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089629726327: \"a3137050-92df-4a83-a00d-bfb9ad1c0165\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8558780
+        "gn:id":8558780,
+        "ovtr:id":"a3137050-92df-4a83-a00d-bfb9ad1c0165"
     },
     "wof:country":"OM",
     "wof:geomhash":"770912a9a0350d2e011b849d95f98dfb",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293380711,
-    "wof:lastmodified":1566672744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zayk",
     "wof:parent_id":421200939,
     "wof:placetype":"locality",

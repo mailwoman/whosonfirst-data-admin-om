@@ -26,6 +26,12 @@
     "lbl:bbox":"56.22678,24.17893,56.26678,24.21893",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492050736998: \"a0a3481d-b532-452c-8329-d3aa0a743bfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":287977
+        "gn:id":287977,
+        "ovtr:id":"a0a3481d-b532-452c-8329-d3aa0a743bfd"
     },
     "wof:country":"OM",
     "wof:geomhash":"1f84dc0e9abe9fea6279be088478239e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343946985,
-    "wof:lastmodified":1566672730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hayl",
     "wof:parent_id":421184225,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.5575,23.09889,57.5975,23.13889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8260281805742: \"589da872-6c91-4eb4-a748-b0365d26debf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":287765
+        "gn:id":287765,
+        "ovtr:id":"589da872-6c91-4eb4-a748-b0365d26debf"
     },
     "wof:country":"OM",
     "wof:geomhash":"ebabfad115b4f12860149072d2c05f7f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276461641,
-    "wof:lastmodified":1566672782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Ghulayyil",
     "wof:parent_id":421186667,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"56.85861,24.11667,56.89861,24.15667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510205276849: \"a6da1106-aa7b-43e7-a02f-232a1f1358d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":412902
+        "gn:id":412902,
+        "ovtr:id":"a6da1106-aa7b-43e7-a02f-232a1f1358d0"
     },
     "wof:country":"OM",
     "wof:geomhash":"79f9169dd641950f6ebafb2bbe5602aa",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225833047,
-    "wof:lastmodified":1566672936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Murtafa`at Saham",
     "wof:parent_id":1108721083,
     "wof:placetype":"locality",

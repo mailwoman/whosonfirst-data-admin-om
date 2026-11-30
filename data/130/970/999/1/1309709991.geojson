@@ -26,6 +26,12 @@
     "lbl:bbox":"58.92083,23.02417,58.96083,23.06417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8950927987501: \"46400e7e-240e-4256-9e56-b20fdfaf0d5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":411287
+        "gn:id":411287,
+        "ovtr:id":"46400e7e-240e-4256-9e56-b20fdfaf0d5e"
     },
     "wof:country":"OM",
     "wof:geomhash":"bbd4a0049c66ae1481b46efed833b3bc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309709991,
-    "wof:lastmodified":1566672853,
+    "wof:lastmodified":1796066469,
     "wof:name":"Firq az Zamiyan",
     "wof:parent_id":421186553,
     "wof:placetype":"locality",

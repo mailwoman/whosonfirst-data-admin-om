@@ -26,6 +26,12 @@
     "lbl:bbox":"57.81997,23.10154,57.85997,23.14154",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754548645022: \"129ea61c-7017-49b0-804e-0175d9ad529e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":412160
+        "gn:id":412160,
+        "ovtr:id":"129ea61c-7017-49b0-804e-0175d9ad529e"
     },
     "wof:country":"OM",
     "wof:geomhash":"f28d2f852cf14937361ad5d98bfb8f7a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360003621,
-    "wof:lastmodified":1566672843,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ar Rissah",
     "wof:parent_id":421185083,
     "wof:placetype":"locality",

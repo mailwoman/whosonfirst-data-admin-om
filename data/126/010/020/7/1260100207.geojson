@@ -26,6 +26,12 @@
     "lbl:bbox":"53.3738,16.79458,53.4138,16.83458",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8080103905071: \"ae536f3f-d4b0-4cc5-a232-f9d342963163\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11556103
+        "gn:id":11556103,
+        "ovtr:id":"ae536f3f-d4b0-4cc5-a232-f9d342963163"
     },
     "wof:country":"OM",
     "wof:geomhash":"db23396084cf7a9f025cf6b90fa73958",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1260100207,
-    "wof:lastmodified":1566672822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizit `Amqat",
     "wof:parent_id":421172085,
     "wof:placetype":"locality",

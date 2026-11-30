@@ -26,6 +26,12 @@
     "lbl:bbox":"57.03306,24.00389,57.07306,24.04389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8005550675125: \"8ce67501-8b24-42c8-bfe0-803e6bc32b28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":286900
+        "gn:id":286900,
+        "ovtr:id":"8ce67501-8b24-42c8-bfe0-803e6bc32b28"
     },
     "wof:country":"OM",
     "wof:geomhash":"15466a169516c2df38c970acd8ce777c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193266321,
-    "wof:lastmodified":1566672815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qasabiyat Al Bu Sa`id",
     "wof:parent_id":421195843,
     "wof:placetype":"locality",

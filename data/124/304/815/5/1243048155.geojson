@@ -26,6 +26,12 @@
     "lbl:bbox":"58.97118,22.80959,59.01118,22.84959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322520205537: \"a29da55e-5885-4acd-aa4e-1dfff45ac80e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":442270
+        "gn:id":442270,
+        "ovtr:id":"a29da55e-5885-4acd-aa4e-1dfff45ac80e"
     },
     "wof:country":"OM",
     "wof:geomhash":"273cce7562784f902d07ad6acfdf929c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243048155,
-    "wof:lastmodified":1566672888,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maqta`",
     "wof:parent_id":1108721077,
     "wof:placetype":"locality",

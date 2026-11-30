@@ -26,6 +26,12 @@
     "lbl:bbox":"53.35535,16.79409,53.39535,16.83409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717736023448: \"9ec2f7f6-ba90-4626-b318-2b5f3923e35a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11556101
+        "gn:id":11556101,
+        "ovtr:id":"9ec2f7f6-ba90-4626-b318-2b5f3923e35a"
     },
     "wof:country":"OM",
     "wof:geomhash":"687a6104da7b5604e97a4ac66b7bdc57",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226735267,
-    "wof:lastmodified":1566672919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barq",
     "wof:parent_id":421172085,
     "wof:placetype":"locality",

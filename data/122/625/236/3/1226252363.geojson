@@ -26,6 +26,12 @@
     "lbl:bbox":"57.32111,23.13139,57.36111,23.17139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8359341780559: \"93dba67c-e581-431c-aef7-3548ee22f4e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":288567
+        "gn:id":288567,
+        "ovtr:id":"93dba67c-e581-431c-aef7-3548ee22f4e0"
     },
     "wof:country":"OM",
     "wof:geomhash":"e8252b280ba360eacd99ffb9839bc70b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226252363,
-    "wof:lastmodified":1578437502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dar al Qal`ah",
     "wof:parent_id":1511838391,
     "wof:placetype":"locality",
